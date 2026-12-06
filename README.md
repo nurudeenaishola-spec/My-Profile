@@ -3,38 +3,34 @@
 [![Live Portfolio](https://img.shields.io/badge/Live_Portfolio-Netlify-00C7B7?logo=netlify&logoColor=white)](https://nurudeen-ishola.netlify.app)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
-A clean, modern, and fully responsive personal portfolio website built with standard web technologies. Designed to showcase projects, technical skills, background, and contact information seamlessly across desktop and mobile devices.
+A clean, modern, and fully responsive personal portfolio website built with semantic HTML5, CSS3, and Vanilla JavaScript. Designed to showcase full-stack web apps, Python data analysis projects, technical stack, education, and AJAX-powered contact messaging across desktop and mobile devices.
+
+<p align="center">
+  <img src="assets/preview.png" alt="Nurudeen Ishola Personal Portfolio Preview" width="100%">
+</p>
 
 ---
 
 ## 🌟 Features
 
-* **Responsive Design:** Optimized for all viewport sizes (mobile phones, tablets, and desktop displays).
-* **Hero Section:** Introduction featuring dynamic text styling and clean call-to-action buttons.
-* **About & Skills:** Visual breakdown of technical competencies with custom animated style components and skill percentage bars.
-* **Projects Overview:** Showcase section highlighting recent applications and code repositories.
-* **Education & Contact:** Dedicated sections containing academic history and a direct message form.
+* **Responsive Design & Smooth Navigation:** Sticky navbar with scroll-spy active indicators and clean mobile stacking across all breakpoints.
+* **Structured Tech Stack:** Categorized skill cards across Frontend, Backend & APIs, Python & Data, and Cloud/Tooling.
+* **6-Project Flagship Grid:** Showcases `Apex Space`, `TastyByte`, `Student Performance Analysis`, `CGPA Calculator`, `Appointment Setter Intake Form`, and `OAUMods` with direct live demo & GitHub links.
+* **AJAX Contact Form:** Submits inquiries inline via Web3Forms `fetch()` without jarring full-page redirects.
+* **SEO & Social Ready:** Includes Open Graph metadata, custom SVG favicon, and `Plus Jakarta Sans` + `JetBrains Mono` typography.
 
 ---
 
 ## 🛠️ Built With
 
-* **HTML5** – Markup and structural foundation.
-* **CSS3** – Custom styling, Flexbox, Grid, animations, and media queries.
-* **Font Awesome** – Scalable vector icons.
+* **HTML5** – Semantic layout, SEO/OG metadata, and lazy-loaded media.
+* **CSS3** – Responsive CSS Grid & Flexbox, smooth scrolling, and hover transitions.
+* **Vanilla JavaScript** – Scroll-spy active state & asynchronous form submission.
+* **Font Awesome & Google Fonts** – Icons and modern typography.
 
 ---
 
 ## 🌐 **[View Live Portfolio Website](https://nurudeen-ishola.netlify.app)**
-
----
-
-## 📱 Mobile Responsiveness
-
-The layout handles viewport scaling dynamically:
-* Single-column stacking for mobile viewports.
-* Flexible container adjustments to prevent horizontal scrolling.
-* Touch-friendly navigation and interactable elements.
 
 ---
 
